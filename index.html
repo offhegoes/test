@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>New Project · The Malaysian Cohort</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/workspace/styles.css" />
+</head>
+<body>
+	<div class="app">
+		<aside class="sidebar">
+			<div class="brand">
+				<div class="logo-circle">TM</div>
+				<div class="brand-text">
+					<div class="brand-top">THE</div>
+					<div class="brand-main">MALAYSIAN</div>
+					<div class="brand-sub">COHORT</div>
+				</div>
+			</div>
+			<nav class="nav">
+				<ul>
+					<li class="nav-section">Dashboard</li>
+					<li class="nav-section expanded">
+						<button class="nav-parent" data-target="project">Project</button>
+						<ul id="project" class="nav-children">
+							<li class="active">List</li>
+						</ul>
+					</li>
+					<li class="nav-section">Questionnaire</li>
+					<li class="nav-section">HI/RA Entry</li>
+					<li class="nav-section">Dietary Entry</li>
+				</ul>
+			</nav>
+		</aside>
+		<main class="main">
+			<header class="topbar">
+				<h1>New Project</h1>
+				<div class="topbar-actions">
+					<button class="icon-btn" aria-label="notifications">🔔</button>
+					<button class="icon-btn" aria-label="grid">🔳</button>
+					<button class="avatar" aria-label="profile">A</button>
+				</div>
+			</header>
+			<div class="breadcrumbs">
+				<a href="#">Dashboard</a>
+				<span>›</span>
+				<a href="#">Project</a>
+				<span>›</span>
+				<a href="#">List</a>
+				<span>›</span>
+				<span class="crumb-current">New</span>
+			</div>
+			<section class="card">
+				<div class="card-title">24HR Records</div>
+				<form class="form-grid" action="#" method="post" onsubmit="return false;">
+					<label class="field">
+						<span>Tarikh Data Diambil <em>*</em></span>
+						<div class="input-with-icon">
+							<span class="input-icon">📅</span>
+							<input type="text" placeholder="0/0/0000" />
+						</div>
+					</label>
+					<label class="field">
+						<span>Participant <em>*</em></span>
+						<select>
+							<option value="">Select</option>
+							<option>Participant 001</option>
+							<option>Participant 002</option>
+						</select>
+					</label>
+					<label class="field">
+						<span>Project <em>*</em></span>
+						<select>
+							<option value="">Select</option>
+							<option>Project A</option>
+							<option>Project B</option>
+						</select>
+					</label>
+					<div class="field field-actions">
+						<button class="primary-btn" type="button">Tambah Rekod Makan/Minum ➕</button>
+					</div>
+				</form>
+			</section>
+			<div class="canvas"></div>
+		</main>
+	</div>
+	<script src="/workspace/script.js"></script>
+</body>
+</html>
